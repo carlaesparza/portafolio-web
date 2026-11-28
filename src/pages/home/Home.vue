@@ -43,12 +43,12 @@ const favorites = useFavoritesStore()
         </span>
       </RouterLink>
     </div>
-    <h1 class="flex justify-center idiqlat-regular min-width text-6xl  md:text-7xl lg:text-8xl text-forest font-bold h-auto pt-8">
+    <h1 class="flex justify-center idiqlat-regular min-width text-6xl  md:text-7xl lg:text-8xl text-forest font-bold h-auto pt-7">
       MARETTA
     </h1>
 
     <div>
-      <div class="flex flex-row gap-8 pt-20 justify-center items-top h-auto ">
+      <div class="flex flex-row gap-8 pt-10 justify-center items-top h-auto ">
         <div>
           <Button class="bg-beige text-forest font-bold space-between hover:bg-sage border border-sage">
             <RouterLink to="/velas">Velas</RouterLink>
@@ -66,11 +66,52 @@ const favorites = useFavoritesStore()
         </div>
       </div>
       
-      <div class="flex justify-center items-center min-h-[60vh] px-6">
-        <div class="marck-script bg-ivory rounded-2xl shadow-md p-6 max-w-3xl w-full mx-auto">
-          <p class=" text-justify text-xl md:text-2xl text-forest">
-            "Encender una vela no es solo un detalle bonito, también es un respiro para el cuerpo. La luz suave ayuda a que la mente se calme, la respiración se vuelve más tranquila y el corazón baja revoluciones. Poco a poco el estrés se suelta y aparecen esas sensaciones de paz que tanto necesitamos en el día a día. A veces, cuidarnos empieza con algo tan sencillo como regalarnos este momento."
+      <div class="flex justify-center items-center px-10 py-15">
+  
+        <div class="relative z-10 bg-ivory rounded-2xl shadow-md p-8 md:p-10 lg:p-12 max-w-3xl lg:max-w-5xl w-full mx-auto text-center">
+
+          <div class="flex items-center justify-center gap-4 mb-4">
+            <div class="w-10 md:w-16 h-px bg-beige"></div>
+
+            <p class="text-sage uppercase tracking-[0.25em] text-sm font-semibold">
+              Nuestra esencia
+            </p>
+
+            <div class="w-10 md:w-16 h-px bg-beige"></div>
+          </div>
+
+          <h2 class="marck-script text-4xl md:text-5xl text-forest mb-6">
+            Un poquito de nuestra historia
+          </h2>
+
+          <div class="flex items-center justify-center gap-2 mb-7">
+            <div class="w-12 h-px bg-beige"></div>
+            <span class="text-sage text-xl">✧</span>
+            <div class="w-12 h-px bg-beige"></div>
+          </div>
+
+          <p class="text-forest text-lg md:text-xl leading-relaxed mb-5">
+            Maretta nace del amor por las cosas hechas a mano y de la ilusión de crear algo especial.
           </p>
+
+          <p class="text-forest text-lg md:text-xl leading-relaxed mb-5">
+            Detrás de cada creación están las manos de una madre que dedica su tiempo, paciencia y cariño a elaborar cada pieza.
+          </p>
+
+          <p class="text-forest text-lg md:text-xl leading-relaxed">
+            Queremos compartir contigo ese amor por los pequeños detalles y llevar un poquito de calidez a tu hogar.
+          </p>
+
+          <div class="mt-8">
+            <span class="text-beige text-2xl">❧</span>
+
+            <p class="marck-script text-2xl md:text-3xl text-sage mt-2">
+              Hecho por sus manos, creado desde el corazón.
+            </p>
+
+            <span class="text-beige text-2xl">❧</span>
+          </div>
+
         </div>
       </div>
     </div>  
