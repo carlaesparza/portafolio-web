@@ -14,7 +14,7 @@ const favorites = useFavoritesStore()
 
 <template>
 
-  <div class="bg-beige h-screen">
+  <div class="bg-beige min-h-screen">
 
     <div class="flex justify-end items-center gap-3 mb-6 pt-4 pr-3">
       <RouterLink

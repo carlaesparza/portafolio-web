@@ -56,14 +56,7 @@ const favoriteProducts = computed(() => {
                 </p>
             </RouterLink>
         </div>
-        <div class="mt-10 flex justify-center">
-            <RouterLink
-                to="/"
-                class="inline-flex items-center justify-center bg-sage text-forest px-8 py-3 rounded-xl font-semibold hover:opacity-90 transition"
-            >
-                Seguir comprando
-            </RouterLink>
-        </div>
+        
   </section>
 </template>
 
