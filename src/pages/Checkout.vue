@@ -2,8 +2,12 @@
 import { computed } from 'vue'
 import { useCartStore } from '@/stores/carrito'
 import { products } from '@/components/data/productes'
+import { ref } from 'vue'
+
 
 const cart = useCartStore()
+
+const pedidoConfirmado = ref(false)
 
 const cartProducts = computed(() => {
   return products.flatMap(product => {
@@ -26,7 +30,7 @@ const total = computed(() => {
 </script>
 
 <template>
-    <div class="min-h-screen bg-ivory p-6 md:p-12">
+    <div v-if="!pedidoConfirmado" class="min-h-screen bg-ivory p-6 md:p-12">
         <div class="max-w-4xl mx-auto">
             <h1 class="text-forest text-3xl md:text-4xl font-bold text-center mb-4">
                 Finalizar compra
@@ -167,9 +171,39 @@ const total = computed(() => {
 
             <button
                 class="w-full bg-forest text-ivory px-6 py-3 rounded-xl font-semibold hover:opacity-90 transition"
+                @click="pedidoConfirmado = true"
             >
                 Confirmar pedido
             </button>
+        </div>
+    </div>
+    <div
+        v-else
+        class="min-h-screen bg-ivory flex items-center text-justify justify-center p-6"
+        >
+        <div class="bg-white rounded-2xl shadow-sm p-8 md:p-12 max-w-xl w-full text-center">
+            <div class="text-5xl text-sage mb-6">
+            ✧
+            </div>
+
+            <h1 class="text-forest text-3xl md:text-4xl font-bold mb-5">
+            ¡Muchas gracias!
+            </h1>
+
+            <h2 class="marck-script text-3xl text-sage mb-6">
+            Tu pedido está preparado...
+            </h2>
+
+            <p class="text-forest text-base md:text-lg leading-relaxed mb-6">
+                Esto es una simulación de lo que se vería en la web de verdad, no se ha hecho ningun pago ni la información va a ningun sitio.
+            </p>
+
+            <RouterLink
+            to="/"
+            class="inline-block bg-forest text-ivory px-8 py-3 rounded-xl font-semibold hover:opacity-90 transition"
+            >
+            Volver a Maretta
+            </RouterLink>
         </div>
     </div>
 </template>
