@@ -7,7 +7,7 @@
     <div class="flex flex-col gap-10 p-4 bg-ivory min-h-screen">
         
 
-        <div class="w-full flex justify-center min-width text-4xl md:text-5xl lg:text-6xl  text-forest font-bold h-auto pt-5">
+        <div class="w-full flex justify-center min-width text-4xl md:text-5xl lg:text-6 xl  text-forest font-bold h-auto pt-5">
             <h1>Velas aromáticas</h1>
         </div>
 

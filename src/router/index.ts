@@ -8,6 +8,7 @@ import Productes from "@/pages/productos/Productes.vue";
 import ProductesDetalls from "@/pages/ProductesDetalls.vue";
 import Carro from "@/pages/Carro.vue";
 import Favoritos from '@/pages/Favoritos.vue'
+import Checkout from '@/pages/Checkout.vue'
 
 
 export const router = createRouter({
@@ -78,6 +79,11 @@ export const router = createRouter({
       path: '/favoritos',
       name: 'favoritos',
       component: Favoritos
+    },
+    {
+      path: '/checkout',
+      name: 'checkout',
+      component: Checkout
     },
   
     {

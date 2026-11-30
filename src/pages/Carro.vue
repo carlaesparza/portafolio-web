@@ -109,11 +109,12 @@ const total = computed(() => {
                 <p class="text-xl font-bold text-forest">
                     Total: {{ total.toFixed(2) }} €
                 </p>
-                <button
-                    class="mt-4 w-full bg-forest text-ivory px-6 py-3 rounded-xl font-semibold hover:opacity-90 transition"
+                <RouterLink
+                    to="/checkout"
+                    class="mt-4 block w-full bg-forest text-ivory px-6 py-3 rounded-xl font-semibold hover:opacity-90 transition text-center"
                     >
-                    Finalizar compra
-                </button>
+                        Finalizar compra
+                </RouterLink>
 
                 <RouterLink
                     to="/"

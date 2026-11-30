@@ -69,17 +69,6 @@ const rutaSeccion = computed(() => {
                             Catálogo
                         </Button>
                     </RouterLink>
-                    <RouterLink to="/carrito">
-                        <div class="relative flex items-center justify-center w-10 h-10 text-forest">
-                            <ShoppingCart class="w-6 h-6" />
-                            <span
-                                v-if="cart.items.length > 0"
-                                class="absolute top-0 right-0 bg-forest text-ivory text-xs rounded-full w-5 h-5 flex items-center justify-center"
-                            >
-                                {{ cart.items.length }}
-                            </span>
-                        </div>
-                    </RouterLink>
                     <RouterLink
                         to="/favoritos"
                         class="relative flex items-center justify-center w-12 h-12 text-forest"
@@ -92,8 +81,18 @@ const rutaSeccion = computed(() => {
                             {{ favorites.favorites.length }}
                         </span>
                     </RouterLink>
-                    
-                    
+                    <RouterLink to="/carrito">
+                        <div class="relative flex items-center justify-center w-10 h-10 text-forest">
+                            <ShoppingCart class="w-6 h-6" />
+                            <span
+                                v-if="cart.items.length > 0"
+                                class="absolute top-0 right-0 bg-forest text-ivory text-xs rounded-full w-5 h-5 flex items-center justify-center"
+                            >
+                                {{ cart.items.length }}
+                            </span>
+                        </div>
+                    </RouterLink>
+
                 </div>
 
                 
